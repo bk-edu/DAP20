@@ -28,6 +28,7 @@ one command:
 ```console
 smarter apply -f my-ai-application.yaml
 ```
+BRRRRRRRRRRRRRROOOOOOOOOOOOOOOOOOOOOOOOKEN
 
 ![Smarter Manifest](https://cdn.smarter.sh/docs/smarter-framework/smarter-manifest.png)
 ![Smarter Web Console](https://cdn.smarter.sh/github.com/smarter-sh/react/dashboard-screenshot.png)
