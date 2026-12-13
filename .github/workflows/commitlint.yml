@@ -255,8 +255,8 @@ jobs:
           To fix your newest commit's message: git commit --amend
           An AI suggests these messages (check them before you use them):
           $AI_SUGGESTIONS
-        To fix an older commit's message: git rebase -i
-        Then update this pull request: git push --force-with-lease"
+          To fix an older commit's message: git rebase -i
+          Then update this pull request: git push --force-with-lease"
       # ----- UNCOMMENT TO HERE -----
       #------------------------------------------------------------------------
 
