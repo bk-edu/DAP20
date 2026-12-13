@@ -29,7 +29,7 @@ one command:
 smarter apply -f my-ai-application.yaml
 ```
 Broken
-T
+T-Y
 
 ![Smarter Manifest](https://cdn.smarter.sh/docs/smarter-framework/smarter-manifest.png)
 ![Smarter Web Console](https://cdn.smarter.sh/github.com/smarter-sh/react/dashboard-screenshot.png)
